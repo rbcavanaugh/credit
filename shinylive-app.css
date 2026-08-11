@@ -1,0 +1,31 @@
+/* Remove the shinylive extension's card styling (background, border, shadow) around the
+   app's iframe, and make sure the iframe itself has no visible border, so the app blends
+   into the page instead of reading as a boxed widget. The app paints its own matching
+   #0f2537 background internally, so this just avoids a mismatched frame around it. */
+div.output-content,
+div.shinylive-wrapper,
+.shinylive-container {
+  background-color: #0f2537 !important;
+  border: none !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+
+.shinylive-viewer iframe,
+iframe.app-frame {
+  border: none !important;
+  background-color: #0f2537 !important;
+}
+
+/* The wrapper shown behind the loading spinner (and behind the iframe before it loads)
+   while webR downloads/boots. shinylive hardcodes this to white by default. */
+.shinylive-viewer .loading-wrapper,
+.loading-wrapper {
+  background-color: #0f2537 !important;
+}
+
+/* The pulsing-hex loading spinner itself. */
+.loading-animation {
+  --animation-start-color: #ebebeb;
+  --animation-end-color: #3b4d5b;
+}
