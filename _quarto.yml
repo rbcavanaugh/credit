@@ -1,0 +1,13 @@
+project:
+  type: website
+  render:
+    - index.qmd
+
+website:
+  title: "CRediT Statement Builder"
+  page-footer: "Built with [Quarto](https://quarto.org) by [rbcavanaugh.github.io](https://rbcavanaugh.github.io)"
+
+format:
+  html:
+    theme: superhero
+    css: shinylive-app.css
